@@ -10,3 +10,6 @@ git add .
 
 git commit -m "Commit Message Here Apu"
 
+git log #show all commits done so far
+
+git log --oneline #show all commits done so far in single line
