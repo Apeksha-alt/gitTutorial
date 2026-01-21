@@ -1,1 +1,12 @@
 git status
+
+git init    #needed only once when make a git repository
+
+touch .gitignore    #to create a new file. Here .gitignore contains the lists of files which we dont want to track
+
+mention the files you dont want to track in the .gitignore
+
+git add .
+
+git commit -m "Commit Message Here Apu"
+
